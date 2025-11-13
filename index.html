@@ -2,64 +2,87 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
-    <title>Landing Page</title>
-    <style>
-        body {
-            background-image: url(./img/WhatsApp\ Image\ 2025-11-12\ at\ 3.46.52\ AM.jpeg);
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            position: relative;
-            overflow: hidden;
-            border-radius: 18px;
-            height: 70vh;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <title>Landing Page</title>
+  <style>
+    body {
+      background-image: url(.//img/WhatsApp\ Image.jpg);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+     height: 110vh;
+    }
+
+    .hero {
+      min-height: 70vh;
+    }
+
+    .hero h1 {
+      font-weight: 700;
+    }
+
+    .btn-custom {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Optional: reduce text size on smaller screens */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+        width: 100% !important;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-    <nav class="navbar navbar-expand-lg -3 my-4">
-        <div class="container-fluid justify-content-end">
-          <ul class="navbar-nav align-items-center gap-3">
-            <li class="nav-item"><a class="nav-link text-black" href="#">Technology</a></li>
-            <li class="nav-item"><a class="nav-link text-black" href="#">Team</a></li>
-            <li class="nav-item"><a class="nav-link text-black" href="#">Talent</a></li>
-            <li class="nav-item"><a class="nav-link text-black" href="#">Vision & Mission</a></li>
-            <a class="border border-4 bg-black rounded-5 text-decoration-none text-white text-center d-inline-flex align-items-center justify-content-center px-3 py-1" href="#">
-                Contact Us
-                <button class="rounded-circle bg-white border-0 ms-3 
-                        style="width: 35px; height: 35px;" 
-                        type="button"><i class="bi bi-arrow-right"></i></button>
-              </a>
-              
-          </ul>
-        </div>
-      </nav>
-      
-      <section class="hero" style="display: flex; align-items: flex-start; font-weight: bolder; padding-top: 170px;">
-        <div class="container text-white">
-          <h1 class="display-5 fw-light mb-4">
-            Shaping Tomorrow's Energy <br> with Smart Solutions
-          </h1>
-          <p class="lead mb-5 w-75">
-            Offering safe, integrable, sustainable electrical energy storage technology. 
-            Minimizing the use of critical raw materials.
-          </p>
-          <div style="display: flex; gap: 15px;">
-            <a href="#" class="btn btn-light rounded-pill px-4">Discover</a>
-            <a href="#" class="btn btn-outline-light rounded-pill px-4">Technology</a>
-          </div>
-        </div>
-      </section>
-      
+  <nav class="navbar navbar-expand-lg my-4">
+    <div class="container-fluid justify-content-end">
+      <ul class="navbar-nav align-items-center gap-3 flex-wrap">
+        <li class="nav-item"><a class="nav-link text-black" href="#">Technology</a></li>
+        <li class="nav-item"><a class="nav-link text-black" href="#">Team</a></li>
+        <li class="nav-item"><a class="nav-link text-black" href="#">Talent</a></li>
+        <li class="nav-item"><a class="nav-link text-black" href="#">Vision & Mission</a></li>
+        <li>
+          <a class="border border-4 bg-black rounded-5 text-decoration-none text-white text-center d-inline-flex align-items-center justify-content-center px-3 py-1"
+            href="#">
+            Contact Us
+            <button class="rounded-circle bg-white border-0 ms-3 btn-custom"
+              style="width: 35px; height: 35px;" type="button"><i class="bi bi-arrow-right"></i></button>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
 
+  <section class="hero" 
+         style="display: flex; align-items: flex-start; margin-top: 90px; margin-bottom: 0;">
+    <div class="container text-white py-5">
+      <h1 class="display-5 fw-light mb-4 ">
+        Shaping Tomorrow's Energy <br> with Smart Solutions
+      </h1>
+      <p class="lead mb-5 w-75 w-md-100">
+        Offering safe, integrable, sustainable electrical energy storage technology.
+        Minimizing the use of critical raw materials.
+      </p>
+      <div class="d-flex flex-wrap gap-3">
+        <a href="#" class="btn btn-light rounded-pill px-4">Discover</a>
+        <a href="#" class="btn btn-outline-light rounded-pill px-4">Technology</a>
+      </div>
+    </div>
+  </section>
 
-    <script src="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>
